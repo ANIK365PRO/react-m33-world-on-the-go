@@ -23,3 +23,10 @@
     
 
 }
+.visited_flag_container{
+   background: magenta;
+}   
+.visited_flag_container img{
+    width: 100px;
+    margin-right: 20px;
+}

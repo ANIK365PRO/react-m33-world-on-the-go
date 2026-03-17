@@ -15,7 +15,14 @@ const Countries = ({countriesPromise}) => {
         setVisitedCountries(newVisitedCountry)
     }
 
-    
+
+    const [visitedFlags, setVisitedFlags] = useState([])
+    const handleVisitedFlags = (flag) => {
+        console.log('handle visited Flags clicked', flag)
+
+        const newVisitedFlags = [...visitedFlags, flag]
+        setVisitedFlags(newVisitedFlags)
+    }
 
     return (
         <div className='countries'>
@@ -27,6 +34,11 @@ const Countries = ({countriesPromise}) => {
                     visitedCountries.map((country, index) => <li key={index}>{country.name.official}</li>)
                 }
             </ol>
+            <div className='visited_flag_container'>
+                {
+                    visitedFlags.map((flag, i)=> <img key={i} src={flag}></img>)
+                }
+            </div>
             </section>
 
             <section className='down-section'>
@@ -34,6 +46,7 @@ const Countries = ({countriesPromise}) => {
                     countries.map(country => <Country 
                         key={country.cca3.cca3} country={country}
                         handleVisitedCountries={handleVisitedCountries}
+                        handleVisitedFlags = {handleVisitedFlags}
                     ></Country>)
                 }
                

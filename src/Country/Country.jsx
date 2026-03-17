@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import './Country.css'
 import Countries from './../Countries/Countries';
 
-const Country = ({country, handleVisitedCountries}) => {
+const Country = ({country, handleVisitedCountries, handleVisitedFlags}) => {
     // console.log(country.name.common)
 
     const [visited, setVisited] = useState(false)
@@ -21,6 +21,7 @@ const Country = ({country, handleVisitedCountries}) => {
             <p>Population : {country.population.population}</p>
 
             <button onClick={handleVisited}> {visited? 'Visited' : 'Not Visited'} </button>
+            <button onClick={() => handleVisitedFlags(country.flags.flags.png)}>Visited Flag</button>
             
         </div>
     );
