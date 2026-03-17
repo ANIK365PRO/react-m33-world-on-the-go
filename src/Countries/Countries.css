@@ -1,0 +1,25 @@
+.countries{
+    border: 2px solid green;
+    border-radius: 10px;
+    background-color: lightgreen;
+    color: white;
+    font-weight: 900;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.countries .down-section{
+    border: 2px solid green;
+    border-radius: 10px;
+    background-color: white;
+    font-weight: 600;
+    color: blueviolet;
+    text-align: center;
+    padding: 10px;
+    display: grid;
+    grid-template-columns: repeat(1, [col-start] 1fr);
+    gap: 10px;
+    
+
+}

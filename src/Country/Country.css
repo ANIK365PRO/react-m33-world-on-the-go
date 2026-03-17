@@ -1,0 +1,10 @@
+.countryCard{
+    border: 2px solid goldenrod;
+    border-radius: 20px;
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+.visitedCard{
+    background-color: orange;
+}

@@ -16,9 +16,9 @@ function App() {
   return (
     <>
       <section >
-        <h3>React-M33 world on the go</h3>
+        <h3 >React-M33 world on the go</h3>
 
-        <Suspense fallback={<p>Loading on the go...</p>}>
+        <Suspense fallback={<h2>Loading on the go...</h2>}>
           <Countries countriesPromise={countriesPromise}></Countries>
         </Suspense>
        
